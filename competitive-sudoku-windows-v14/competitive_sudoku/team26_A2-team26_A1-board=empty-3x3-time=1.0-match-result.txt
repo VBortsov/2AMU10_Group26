@@ -1,0 +1,41 @@
+team26_A2 - team26_A1 0-1
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 0-1
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 0-1
+
+team26_A2 - team26_A1 0-1
+
+team26_A1 - team26_A2 0-1
+
+team26_A2 - team26_A1 0-1
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 1-0
+
+team26_A1 - team26_A2 1-0
+
+team26_A2 - team26_A1 0-1
+
+team26_A1 - team26_A2 0-1
+
+Match result: team26_A2 - team26_A1 10-10
