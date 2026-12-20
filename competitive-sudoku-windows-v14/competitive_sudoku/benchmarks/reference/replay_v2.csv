@@ -1,0 +1,5 @@
+case,a1_game,placements,v1_move,v2_move,elapsed_s
+before-rejection,1,72,"(6,0) -> 5","(7,7) -> 5",0.005892
+after-rejection,1,73,"(3,0) -> 6","(3,0) -> 6",0.000696
+territory,2,62,"(0,2) -> 6","(1,5) -> 1",1.254369
+corner,2,68,"(2,0) -> 4","(8,5) -> 3",0.122834

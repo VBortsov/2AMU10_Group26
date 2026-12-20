@@ -1,0 +1,7 @@
+position,search,repeat,remaining,completed_depth,placement_pass_s,rejection_pass_s,elapsed_s,chosen
+late,A1 search,1,17,7,,,3.000138,"(3,0) -> 2"
+late,A2 v2,1,17,,0.038479,0.102754,0.103905,"(3,0) -> 2"
+late,A2 v2,2,17,,0.037802,0.101425,0.102645,"(3,0) -> 2"
+late,A1 search,2,17,7,,,3.000087,"(3,0) -> 2"
+late,A1 search,3,17,7,,,3.000067,"(3,0) -> 2"
+late,A2 v2,3,17,,0.03826,0.104631,0.105849,"(3,0) -> 2"

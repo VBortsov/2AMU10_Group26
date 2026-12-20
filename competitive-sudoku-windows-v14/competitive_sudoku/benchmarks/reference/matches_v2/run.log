@@ -1,0 +1,201 @@
+Game 1/100: team26_A2 vs team26_A1 (empty-3x3.txt)
+  team26_A2 win
+Game 2/100: team26_A2 vs team26_E2 (empty-3x3.txt)
+  team26_A2 win
+Game 3/100: team26_A2 vs team26_A2_v1 (empty-3x3.txt)
+  team26_A2 win
+Game 4/100: team26_A2 vs team26_A2_control (empty-3x3.txt)
+  team26_A2 loss
+Game 5/100: team26_A2 vs greedy_player (empty-3x3.txt)
+  team26_A2 win
+Game 6/100: team26_A1 vs team26_A2 (empty-3x3.txt)
+  team26_A2 win
+Game 7/100: team26_E2 vs team26_A2 (empty-3x3.txt)
+  team26_A2 loss
+Game 8/100: team26_A2_v1 vs team26_A2 (empty-3x3.txt)
+  team26_A2 win
+Game 9/100: team26_A2_control vs team26_A2 (empty-3x3.txt)
+  team26_A2 win
+Game 10/100: greedy_player vs team26_A2 (empty-3x3.txt)
+  team26_A2 win
+Game 11/100: team26_A2 vs team26_A1 (start-01.txt)
+  team26_A2 win
+Game 12/100: team26_A2 vs team26_E2 (start-01.txt)
+  team26_A2 win
+Game 13/100: team26_A2 vs team26_A2_v1 (start-01.txt)
+  team26_A2 win
+Game 14/100: team26_A2 vs team26_A2_control (start-01.txt)
+  team26_A2 win
+Game 15/100: team26_A2 vs greedy_player (start-01.txt)
+  team26_A2 win
+Game 16/100: team26_A1 vs team26_A2 (start-01.txt)
+  team26_A2 win
+Game 17/100: team26_E2 vs team26_A2 (start-01.txt)
+  team26_A2 win
+Game 18/100: team26_A2_v1 vs team26_A2 (start-01.txt)
+  team26_A2 win
+Game 19/100: team26_A2_control vs team26_A2 (start-01.txt)
+  team26_A2 win
+Game 20/100: greedy_player vs team26_A2 (start-01.txt)
+  team26_A2 win
+Game 21/100: team26_A2 vs team26_A1 (start-02.txt)
+  team26_A2 win
+Game 22/100: team26_A2 vs team26_E2 (start-02.txt)
+  team26_A2 win
+Game 23/100: team26_A2 vs team26_A2_v1 (start-02.txt)
+  team26_A2 win
+Game 24/100: team26_A2 vs team26_A2_control (start-02.txt)
+  team26_A2 win
+Game 25/100: team26_A2 vs greedy_player (start-02.txt)
+  team26_A2 win
+Game 26/100: team26_A1 vs team26_A2 (start-02.txt)
+  team26_A2 win
+Game 27/100: team26_E2 vs team26_A2 (start-02.txt)
+  team26_A2 loss
+Game 28/100: team26_A2_v1 vs team26_A2 (start-02.txt)
+  team26_A2 win
+Game 29/100: team26_A2_control vs team26_A2 (start-02.txt)
+  team26_A2 win
+Game 30/100: greedy_player vs team26_A2 (start-02.txt)
+  team26_A2 win
+Game 31/100: team26_A2 vs team26_A1 (start-03.txt)
+  team26_A2 win
+Game 32/100: team26_A2 vs team26_E2 (start-03.txt)
+  team26_A2 win
+Game 33/100: team26_A2 vs team26_A2_v1 (start-03.txt)
+  team26_A2 loss
+Game 34/100: team26_A2 vs team26_A2_control (start-03.txt)
+  team26_A2 win
+Game 35/100: team26_A2 vs greedy_player (start-03.txt)
+  team26_A2 win
+Game 36/100: team26_A1 vs team26_A2 (start-03.txt)
+  team26_A2 win
+Game 37/100: team26_E2 vs team26_A2 (start-03.txt)
+  team26_A2 win
+Game 38/100: team26_A2_v1 vs team26_A2 (start-03.txt)
+  team26_A2 win
+Game 39/100: team26_A2_control vs team26_A2 (start-03.txt)
+  team26_A2 loss
+Game 40/100: greedy_player vs team26_A2 (start-03.txt)
+  team26_A2 win
+Game 41/100: team26_A2 vs team26_A1 (start-04.txt)
+  team26_A2 win
+Game 42/100: team26_A2 vs team26_E2 (start-04.txt)
+  team26_A2 win
+Game 43/100: team26_A2 vs team26_A2_v1 (start-04.txt)
+  team26_A2 win
+Game 44/100: team26_A2 vs team26_A2_control (start-04.txt)
+  team26_A2 win
+Game 45/100: team26_A2 vs greedy_player (start-04.txt)
+  team26_A2 win
+Game 46/100: team26_A1 vs team26_A2 (start-04.txt)
+  team26_A2 win
+Game 47/100: team26_E2 vs team26_A2 (start-04.txt)
+  team26_A2 win
+Game 48/100: team26_A2_v1 vs team26_A2 (start-04.txt)
+  team26_A2 win
+Game 49/100: team26_A2_control vs team26_A2 (start-04.txt)
+  team26_A2 win
+Game 50/100: greedy_player vs team26_A2 (start-04.txt)
+  team26_A2 win
+Game 51/100: team26_A2 vs team26_A1 (start-05.txt)
+  team26_A2 win
+Game 52/100: team26_A2 vs team26_E2 (start-05.txt)
+  team26_A2 win
+Game 53/100: team26_A2 vs team26_A2_v1 (start-05.txt)
+  team26_A2 win
+Game 54/100: team26_A2 vs team26_A2_control (start-05.txt)
+  team26_A2 win
+Game 55/100: team26_A2 vs greedy_player (start-05.txt)
+  team26_A2 win
+Game 56/100: team26_A1 vs team26_A2 (start-05.txt)
+  team26_A2 win
+Game 57/100: team26_E2 vs team26_A2 (start-05.txt)
+  team26_A2 win
+Game 58/100: team26_A2_v1 vs team26_A2 (start-05.txt)
+  team26_A2 win
+Game 59/100: team26_A2_control vs team26_A2 (start-05.txt)
+  team26_A2 win
+Game 60/100: greedy_player vs team26_A2 (start-05.txt)
+  team26_A2 win
+Game 61/100: team26_A2 vs team26_A1 (start-06.txt)
+  team26_A2 win
+Game 62/100: team26_A2 vs team26_E2 (start-06.txt)
+  team26_A2 loss
+Game 63/100: team26_A2 vs team26_A2_v1 (start-06.txt)
+  team26_A2 win
+Game 64/100: team26_A2 vs team26_A2_control (start-06.txt)
+  team26_A2 win
+Game 65/100: team26_A2 vs greedy_player (start-06.txt)
+  team26_A2 win
+Game 66/100: team26_A1 vs team26_A2 (start-06.txt)
+  team26_A2 win
+Game 67/100: team26_E2 vs team26_A2 (start-06.txt)
+  team26_A2 loss
+Game 68/100: team26_A2_v1 vs team26_A2 (start-06.txt)
+  team26_A2 win
+Game 69/100: team26_A2_control vs team26_A2 (start-06.txt)
+  team26_A2 win
+Game 70/100: greedy_player vs team26_A2 (start-06.txt)
+  team26_A2 win
+Game 71/100: team26_A2 vs team26_A1 (start-07.txt)
+  team26_A2 win
+Game 72/100: team26_A2 vs team26_E2 (start-07.txt)
+  team26_A2 win
+Game 73/100: team26_A2 vs team26_A2_v1 (start-07.txt)
+  team26_A2 win
+Game 74/100: team26_A2 vs team26_A2_control (start-07.txt)
+  team26_A2 win
+Game 75/100: team26_A2 vs greedy_player (start-07.txt)
+  team26_A2 win
+Game 76/100: team26_A1 vs team26_A2 (start-07.txt)
+  team26_A2 win
+Game 77/100: team26_E2 vs team26_A2 (start-07.txt)
+  team26_A2 win
+Game 78/100: team26_A2_v1 vs team26_A2 (start-07.txt)
+  team26_A2 win
+Game 79/100: team26_A2_control vs team26_A2 (start-07.txt)
+  team26_A2 win
+Game 80/100: greedy_player vs team26_A2 (start-07.txt)
+  team26_A2 win
+Game 81/100: team26_A2 vs team26_A1 (start-08.txt)
+  team26_A2 win
+Game 82/100: team26_A2 vs team26_E2 (start-08.txt)
+  team26_A2 win
+Game 83/100: team26_A2 vs team26_A2_v1 (start-08.txt)
+  team26_A2 win
+Game 84/100: team26_A2 vs team26_A2_control (start-08.txt)
+  team26_A2 win
+Game 85/100: team26_A2 vs greedy_player (start-08.txt)
+  team26_A2 win
+Game 86/100: team26_A1 vs team26_A2 (start-08.txt)
+  team26_A2 win
+Game 87/100: team26_E2 vs team26_A2 (start-08.txt)
+  team26_A2 win
+Game 88/100: team26_A2_v1 vs team26_A2 (start-08.txt)
+  team26_A2 win
+Game 89/100: team26_A2_control vs team26_A2 (start-08.txt)
+  team26_A2 win
+Game 90/100: greedy_player vs team26_A2 (start-08.txt)
+  team26_A2 win
+Game 91/100: team26_A2 vs team26_A1 (start-09.txt)
+  team26_A2 win
+Game 92/100: team26_A2 vs team26_E2 (start-09.txt)
+  team26_A2 win
+Game 93/100: team26_A2 vs team26_A2_v1 (start-09.txt)
+  team26_A2 win
+Game 94/100: team26_A2 vs team26_A2_control (start-09.txt)
+  team26_A2 win
+Game 95/100: team26_A2 vs greedy_player (start-09.txt)
+  team26_A2 win
+Game 96/100: team26_A1 vs team26_A2 (start-09.txt)
+  team26_A2 loss
+Game 97/100: team26_E2 vs team26_A2 (start-09.txt)
+  team26_A2 win
+Game 98/100: team26_A2_v1 vs team26_A2 (start-09.txt)
+  team26_A2 win
+Game 99/100: team26_A2_control vs team26_A2 (start-09.txt)
+  team26_A2 win
+Game 100/100: greedy_player vs team26_A2 (start-09.txt)
+  team26_A2 win
+Results: benchmarks/results/matches_v2

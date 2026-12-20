@@ -1,0 +1,121 @@
+Game 1/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 2/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 3/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 4/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 5/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 6/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 7/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 8/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 9/60: team26_A2 vs greedy_player
+  team26_A2 loss
+Game 10/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 11/60: team26_A1 vs team26_A2
+  team26_A2 win
+Game 12/60: greedy_player vs team26_A2
+  team26_A2 loss
+Game 13/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 14/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 15/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 16/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 17/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 18/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 19/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 20/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 21/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 22/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 23/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 24/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 25/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 26/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 27/60: team26_A2 vs greedy_player
+  team26_A2 loss
+Game 28/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 29/60: team26_A1 vs team26_A2
+  team26_A2 win
+Game 30/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 31/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 32/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 33/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 34/60: team26_A2_control vs team26_A2
+  team26_A2 win
+Game 35/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 36/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 37/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 38/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 39/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 40/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 41/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 42/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 43/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 44/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 45/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 46/60: team26_A2_control vs team26_A2
+  team26_A2 win
+Game 47/60: team26_A1 vs team26_A2
+  team26_A2 loss
+Game 48/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 49/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 50/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 51/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 52/60: team26_A2_control vs team26_A2
+  team26_A2 win
+Game 53/60: team26_A1 vs team26_A2
+  team26_A2 draw
+Game 54/60: greedy_player vs team26_A2
+  team26_A2 win
+Game 55/60: team26_A2 vs team26_A2_control
+  team26_A2 win
+Game 56/60: team26_A2 vs team26_A1
+  team26_A2 loss
+Game 57/60: team26_A2 vs greedy_player
+  team26_A2 win
+Game 58/60: team26_A2_control vs team26_A2
+  team26_A2 loss
+Game 59/60: team26_A1 vs team26_A2
+  team26_A2 win
+Game 60/60: greedy_player vs team26_A2
+  team26_A2 win
+Results: benchmarks/results/matches
